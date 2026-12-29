@@ -27,6 +27,12 @@ Playbooks enxutos que uso no dia a dia: carrossel, conselho de marketing,
 copy, edição de vídeo, design sem cara de IA, textura generativa, mistura
 de cor, mapa pôster local e outros. Índice em [`skills/`](skills/).
 
+## Auditoria cruzada da memória
+
+Roteiro para uma equipe de IAs procurar contradição, regra vencida e
+erro repetido na memória do assistente, com aprovação item a item antes
+de qualquer mudança: [`auditoria-cruzada-memoria.md`](auditoria-cruzada-memoria.md).
+
 ## Contato
 
 Instagram: [@socialnamedia](https://www.instagram.com/socialnamedia)
