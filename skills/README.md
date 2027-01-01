@@ -10,5 +10,7 @@ material (explicação em 3 níveis, quiz e flashcards, num HTML que abre
 no celular), tradução bilíngue lado a lado, parágrafo a parágrafo, com
 glossário fixo de termos técnicos, conferência somente leitura antes
 de publicar (segredo vazado, instrução perigosa, skill quebrada e link
-morto) e inventário das skills instaladas (quantidade, tamanho e quais
-têm script).
+morto), inventário das skills instaladas (quantidade, tamanho e quais
+têm script) e criação de logo para negócio pequeno pelo método de
+designer (briefing em português, 12 ideias, 3 conceitos em SVG preto,
+teste em tamanho pequeno e kit de marca só depois da escolha aprovada).
